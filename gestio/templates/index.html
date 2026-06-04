@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}
+Inici
+{% endblock %}
+
+{% block content %}
+
+<div class="hero">
+
+    <div class="hero-text">
+
+        <h2>Benvingut al sistema de gestió de la cursa</h2>
+
+        <p>
+            La Cursa de Sant Jordi és una activitat esportiva organitzada per l'Institut Sa Palomera per fomentar l'esport, la participació i el treball en equip.
+        </p>
+
+        <p>
+            Aquesta aplicació permet gestionar els corredors participants i les seves inscripcions de manera ràpida i senzilla.
+        </p>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="{% static 'images/corredor.png' %}" alt="Corredor">
+    </div>
+
+</div>
+
+<hr>
+
+<h3>Què pots fer?</h3>
+
+<ul>
+    <li>Consultar la llista de corredors.</li>
+    <li>Registrar nous participants.</li>
+    <li>Gestionar les inscripcions.</li>
+    <li>Consultar totes les inscripcions registrades.</li>
+</ul>
+
+<hr>
+
+<h3>Informació de la cursa</h3>
+
+<p>
+La jornada de Sant Jordi és una de les activitats més importants del centre i combina esport, convivència i participació de tota la comunitat educativa.
+</p>
+
+{% endblock %}

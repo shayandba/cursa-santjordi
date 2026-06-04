@@ -1,0 +1,41 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Cursa Sant Jordi{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+
+
+<header>
+
+    <img src="{% static 'images/logo.png' %}" alt="Logo Sa Palomera" class="logo">
+
+    <h1>Cursa de Sant Jordi</h1>
+
+    <p>Institut Sa Palomera</p>
+
+</header>
+
+
+
+<nav>
+    <a href="/">Inici</a>
+    <a href="/corredors/">Corredors</a>
+    <a href="/inscripcions/">Inscripcions</a>
+</nav>
+
+<div class="container">
+
+    {% block content %}
+    {% endblock %}
+
+</div>
+
+</body>
+</html>

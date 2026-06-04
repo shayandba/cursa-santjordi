@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Inscripcions
+{% endblock %}
+
+{% block content %}
+
+<h2>Llista d'inscripcions</h2>
+
+<a href="/inscripcions/nova/">
+    Nova inscripció
+</a>
+
+<hr>
+
+<ul>
+
+{% for inscripcio in inscripcions %}
+
+<li>
+    {{ inscripcio.corredor }}
+    -
+    {{ inscripcio.categoria }}
+    -
+    {{ inscripcio.data_inscripcio }}
+</li>
+
+{% endfor %}
+
+</ul>
+
+{% endblock %}

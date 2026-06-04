@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Nova inscripció
+{% endblock %}
+
+{% block content %}
+
+<h2>Nova inscripció</h2>
+
+<form method="post">
+
+    {% csrf_token %}
+
+    {{ formulari.as_p }}
+
+    <button type="submit">
+        Guardar inscripció
+    </button>
+
+</form>
+
+{% endblock %}
